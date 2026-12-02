@@ -630,7 +630,17 @@ categories:
         items:
           - name: Some guidelines and recommendations for the design of a Hebrew book typeface
             url: https://issuu.com/gerryleonidas/docs/2003_dissertation_adistern
+            offline: true
             description: MA dissertation by Adi Stern
+            links:
+              - name: Archived copy
+                url: https://web.archive.org/web/20230225111846/https://issuu.com/gerryleonidas/docs/2003_dissertation_adistern
+          - name: "Harmony and Converse: The Story of Noam Text"
+            url: https://vimeo.com/379526442
+            description: A Type Directors Club talk by Adi Stern and Veronika Burian on developing a Latin–Hebrew typeface family, including an introduction to the Hebrew script.
+          - name: "David Hebrew: The First Multi-Style Hebrew Typeface Family"
+            url: https://www.typeculture.com/academic-resource/articles-essays/david-hebrew-first-multi-style-hebrew-typeface-family/
+            description: An MA dissertation by Shani Avni examining Ismar David’s Hebrew typeface family, with historical context, visual analysis, and insights into his design process.
       - name: Canadian Syllabics
         items:
           - name: Lava Syllabics type specimen [PDF]
