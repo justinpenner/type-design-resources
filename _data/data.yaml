@@ -81,6 +81,9 @@ categories:
             description: Typographic Society of Munich hosts a wide range of in-person workshops and courses on typography, including type design.
       - name: Courses
         items:
+          - name: Origin of Type Frameworks Course
+            url: https://www.lettermodel.org/OTF-course.html
+            description: An online course by Frank E. Blokland and Jürgen Willrodt combining historical research, type design, and font production, including spacing, kerning, and automation.
           - name: Expert class Type design
             url: https://www.plantininstitute.be/typedesign/index.html
             description: An online, comprehensive course on type design offered by The Plantin Institute of Typography.
@@ -156,6 +159,13 @@ categories:
     subcategories:
       - name: Commercial font editors
         items:
+          - name: DTL FoundryMaster
+            url: https://www.fontmaster.nl/foundrymaster.html
+            description: A font editor developed by DTL for internal use, also available to the type community upon request.
+            data:
+              - Windows
+              - Mac
+              - Linux
           - name: FontLab
             url: https://www.fontlab.com/
             description: An all-in-one font editor for Mac and Windows – first released in 1992.
@@ -1029,6 +1039,9 @@ categories:
           - name: DTL OTMaster
             url: https://www.fontmaster.nl/otmaster.html
             description: A dedicated app for font engineering that allows you to perform a wide range of proof tests, QA checks, and edits to your font files.
+          - name: DTL CompareMaster
+            url: https://www.fontmaster.nl/more.html
+            description: A tool for comparing glyph contours, metrics, and hinting between OpenType CFF or PostScript Type 1 fonts. Generates text reports and overlaid outline plots to help check changes between font versions.
           - name: VerticalMetricsTools
             url: https://github.com/mathieureguer/VerticalMetricsTools
             description: Managing vertical metrics is one of the most common font engineering problems. This set of Python tools includes a command line tool which generates a PDF to preview the vertical metrics of a font.
