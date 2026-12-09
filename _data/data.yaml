@@ -859,6 +859,9 @@ categories:
           - name: Font Proofer
             url: https://fontproofer.com/
             description: A commercial app for proofing fonts, by Peter Nowell. Integrates with Glyphs and RoboFont, allowing you to re-generate proofs anytime with a single click.
+          - name: Hellbox
+            url: https://hellbox.com/
+            description: A commercial Mac app by Jake Fleming that generates PDF proofs and automatically updates them as you work in Glyphs, RoboFont, or FontLab. Also works with compiled fonts.
           - name: drawBotProofing
             url: https://github.com/adobe-type-tools/drawBotProofing
             description: A set of scripts for generating PDF proofs from a fonts or UFOs, by Frank Grießhammer.
